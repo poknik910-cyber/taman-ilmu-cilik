@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1D2B53">
+<title>Pasang Taman Ilmu Cilik</title>
+<link rel="icon" href="icon-192.png">
+<style>
+@font-face { font-family: "Baloo"; src: url("fonts/baloo2.ttf"); font-weight: 400 800; }
+@font-face { font-family: "Nunito"; src: url("fonts/nunito.ttf"); font-weight: 200 1000; }
+:root { --ink: #1D2B53; --ink2: #3B4A72; --sky: #BFE6FF; --sun: #FFC93C; --sun-d: #D9A21A; --grass: #5CC46A; --grass-d: #3E9C4B; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--sky); color: var(--ink); font-family: "Nunito", system-ui, sans-serif; }
+main { max-width: 520px; margin: 0 auto; padding: 18px max(16px, env(safe-area-inset-left, 0px)) 24px max(16px, env(safe-area-inset-right, 0px)); display: flex; flex-direction: column; gap: 14px; }
+.hero { background: var(--ink); color: #fff; border-radius: 28px; padding: 22px 18px; display: flex; gap: 14px; align-items: center; }
+.hero img { width: 84px; height: 84px; border-radius: 22px; flex: none; }
+h1 { margin: 0; font-family: "Baloo", sans-serif; font-size: 30px; line-height: 1.05; }
+h1 span { color: var(--sun); display: block; }
+.hero p { margin: 6px 0 0; font-weight: 700; font-size: 14px; color: #DDE6FF; }
+.card { background: #fff; border-radius: 24px; padding: 16px; box-shadow: 0 6px 0 rgba(29,43,83,.10); }
+.card h2 { margin: 0 0 4px; font-family: "Baloo", sans-serif; font-size: 22px; }
+.btn { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 58px; border-radius: 18px; font-weight: 800; font-size: 18px; text-decoration: none; color: var(--ink); margin: 10px 0 12px; }
+.android { background: var(--grass); box-shadow: 0 5px 0 var(--grass-d); }
+.iphone { background: var(--sun); box-shadow: 0 5px 0 var(--sun-d); }
+ol { margin: 0; padding-left: 22px; line-height: 1.55; font-weight: 600; }
+li { margin-bottom: 6px; }
+b.k { background: var(--sun); border-radius: 8px; padding: 1px 8px; }
+.note { font-size: 13px; color: var(--ink2); font-weight: 700; margin: 8px 0 0; }
+.foot { text-align: center; font-size: 12px; font-weight: 700; color: var(--ink2); line-height: 1.4; }
+</style>
+</head>
+<body>
+<main>
+  <div class="hero"><img src="icon-192.png" alt=""><div><h1>Taman Ilmu<span>Cilik</span></h1><p>Game belajar umur 5–12 · Jawi &amp; Iqra' · Solat · 7 subjek Prasekolah–Tahun 6</p></div></div>
+
+  <section class="card">
+    <h2>📱 Telefon Android</h2>
+    <a class="btn android" href="TamanIlmuCilik.apk" download>⬇️ Muat turun APK (±29 MB)</a>
+    <ol>
+      <li>Tekan butang hijau di atas. Jika ada amaran, tekan <b>Muat turun juga</b>.</li>
+      <li>Selepas siap, buka fail <b>TamanIlmuCilik.apk</b> (dari notifikasi atau folder Muat Turun).</li>
+      <li>Jika diminta, benarkan <b>"Pasang dari sumber ini"</b> / <i>Install unknown apps</i>, kemudian kembali.</li>
+      <li>Tekan <b>Pasang</b>. Jika Play Protect beri amaran, tekan <b>Pasang juga</b>.</li>
+      <li>Buka app, isi nama anak dan mula bermain.</li>
+    </ol>
+    <p class="note">Huawei: jika tiada pilihan, buka Tetapan → Keselamatan → Pasang app luaran → benarkan pelayar.</p>
+  </section>
+
+  <section class="card">
+    <h2>🍎 iPhone / iPad</h2>
+    <a class="btn iphone" href="index.html">▶️ Buka app dalam Safari</a>
+    <ol>
+      <li>Buka halaman ini menggunakan <b>Safari</b>.</li>
+      <li>Tekan butang kuning di atas.</li>
+      <li>Tekan ikon <b>Kongsi</b> (kotak dengan anak panah ke atas).</li>
+      <li>Pilih <b>Add to Home Screen</b> → <b>Add</b>.</li>
+      <li>Ikon Taman Ilmu Cilik akan muncul di skrin utama.</li>
+    </ol>
+    <p class="note">Android juga boleh guna cara ini melalui Chrome: ⋮ → Tambah ke skrin utama.</p>
+  </section>
+
+  <section class="card">
+    <h2>🔄 Kandungan baharu</h2>
+    <p style="margin:0;font-weight:600;line-height:1.5">Apabila ada soalan atau game baharu, buka app → <b>Ibu bapa</b> → <b class="k">Semak &amp; kemas kini</b>. Tidak perlu pasang semula.</p>
+  </section>
+
+  <p class="foot">© Hak milik poknik910@gmail.com<br>Cadangan &amp; penambahbaikan: emel poknik910@gmail.com atau WhatsApp +60 19-940 9950</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+ "version": 3,
+ "notes": "Versi 1.2: laman baharu di GitHub",
+ "files": [
+  "data_games.js",
+  "data_t1.js",
+  "data_subjects.js",
+  "voice.js",
+  "audio/keys_local.js",
+  "audio/keys.js",
+  "gen.js",
+  "data_upper.js",
+  "app.js",
+  "games.js"
+ ]
+}
