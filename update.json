@@ -1,6 +1,6 @@
 {
- "version": 3,
- "notes": "Versi 1.2: laman baharu di GitHub",
+ "version": 4,
+ "notes": "Versi English: ibu bapa boleh pilih Bahasa Malaysia atau English (Ibu bapa → Bahasa app)",
  "files": [
   "data_games.js",
   "data_t1.js",
@@ -11,6 +11,8 @@
   "gen.js",
   "data_upper.js",
   "app.js",
+  "i18n_data.js",
+  "i18n.js",
   "games.js"
  ]
 }
